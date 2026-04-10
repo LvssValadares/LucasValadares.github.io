@@ -63,8 +63,8 @@ export const Banner = () => {
                   <h1>{"Hi I'm Lucas Valadares "}</h1>
                   <span className="wrap"> {text}</span>
                   <p>
-                    Text Exemple Text Exemple Text Exemple Text Exemple Text
-                    Exemple Text Exemple
+                    I am a developer primarily focused on technologies that
+                    utilize the C# language (APS.NET, .NET MAUI, and Unity).
                   </p>
                   <button onClick={() => console.log("connect")}>
                     Let's Connect <ArrowRightCircle size={25} />

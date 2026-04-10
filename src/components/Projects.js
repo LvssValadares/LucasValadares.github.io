@@ -39,7 +39,7 @@ export const Projects = () => {
                   }
                 >
                   <h2>Projects</h2>
-                  <p>Descrição de algo</p>
+                  <p>Some personal projects for study purposes.</p>
                 </div>
               )}
             </TrackVisibility>
@@ -51,13 +51,13 @@ export const Projects = () => {
                 id="pills-tab"
               >
                 <Nav.Item>
-                  <Nav.Link eventKey="first">Tab One</Nav.Link>
+                  <Nav.Link eventKey="first">ASP.NET</Nav.Link>
                 </Nav.Item>
                 <Nav.Item>
-                  <Nav.Link eventKey="second">Unity Project</Nav.Link>
+                  <Nav.Link eventKey="second">.NET MAUI</Nav.Link>
                 </Nav.Item>
                 <Nav.Item>
-                  <Nav.Link eventKey="third">Tab Three</Nav.Link>
+                  <Nav.Link eventKey="third">Unity</Nav.Link>
                 </Nav.Item>
               </Nav>
 
